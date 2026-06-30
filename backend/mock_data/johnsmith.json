@@ -1,0 +1,30 @@
+{
+  "id": "li_john456",
+  "full_name": "John Smith",
+  "headline": "Frontend Developer at Meta",
+  "location": { "city": "New York", "region": "NY", "country": "US" },
+  "email": "john.smith@example.com",
+  "phone": "+12125550102",
+  "linkedin_url": "https://linkedin.com/in/johnsmith",
+  "github_url": "https://github.com/johnsmith_ui",
+  "portfolio_url": "https://johnsmith.design",
+  "summary": "Passionate about building intuitive and accessible user interfaces.",
+  "skills": ["React", "TypeScript", "Tailwind CSS", "GraphQL", "Figma"],
+  "experience": [
+    {
+      "company": "Meta",
+      "title": "Frontend Developer",
+      "start": "2019-07",
+      "end": null,
+      "description": "Working on React performance optimization."
+    }
+  ],
+  "education": [
+    {
+      "institution": "NYU",
+      "degree": "B.A.",
+      "field": "Design",
+      "end_year": 2019
+    }
+  ]
+}

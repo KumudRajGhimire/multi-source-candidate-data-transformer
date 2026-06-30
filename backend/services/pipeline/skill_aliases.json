@@ -1,0 +1,9 @@
+{
+  "Python":      ["python3", "python programming", "python2"],
+  "JavaScript":  ["js", "javascript", "node.js", "nodejs"],
+  "React":       ["reactjs", "react.js", "react native"],
+  "Go":          ["golang"],
+  "PostgreSQL":  ["postgres", "postgresql"],
+  "Kafka":       ["apache kafka"],
+  "Distributed Systems": ["distributed computing"]
+}

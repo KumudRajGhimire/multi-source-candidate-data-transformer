@@ -1,0 +1,21 @@
+Jane Doe
+jane.doe@gmail.com | (415) 555-0101 | San Francisco, CA
+
+
+SKILLS
+Python, Go, PostgreSQL, Kafka, React, Distributed Systems, Python Programming
+
+
+EXPERIENCE
+Stripe — Senior Software Engineer
+March 2021 – Present
+Led redesign of payment infrastructure. Reduced latency by 40%.
+
+
+Dropbox — Software Engineer
+June 2018 – February 2021
+Built sync engine. Improved reliability of file conflict resolution.
+
+
+EDUCATION
+UC Berkeley, B.S. Computer Science, 2018

@@ -1,0 +1,87 @@
+{
+  "fields": [
+    {
+      "path": "candidate_id",
+      "from": "candidate_id",
+      "type": "string",
+      "enabled": true
+    },
+    {
+      "path": "full_name",
+      "from": "full_name.value",
+      "type": "string",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "path": "emails",
+      "from": "emails",
+      "type": "object[]",
+      "required": true,
+      "enabled": true
+    },
+    {
+      "path": "phones",
+      "from": "phones",
+      "type": "object[]",
+      "enabled": true
+    },
+    {
+      "path": "location",
+      "from": "location.value",
+      "type": "object",
+      "enabled": true
+    },
+    {
+      "path": "links",
+      "from": "links",
+      "type": "object",
+      "enabled": true
+    },
+    {
+      "path": "headline",
+      "from": "headline.value",
+      "type": "string",
+      "enabled": true
+    },
+    {
+      "path": "years_experience",
+      "from": "years_experience",
+      "type": "number",
+      "enabled": true
+    },
+    {
+      "path": "skills",
+      "from": "skills",
+      "type": "object[]",
+      "enabled": true
+    },
+    {
+      "path": "experience",
+      "from": "experience",
+      "type": "object[]",
+      "enabled": true
+    },
+    {
+      "path": "education",
+      "from": "education",
+      "type": "object[]",
+      "enabled": true
+    },
+    {
+      "path": "provenance",
+      "from": "provenance",
+      "type": "object[]",
+      "enabled": true
+    },
+    {
+      "path": "overall_confidence",
+      "from": "overall_confidence",
+      "type": "number",
+      "enabled": true
+    }
+  ],
+  "include_confidence": true,
+  "include_provenance": true,
+  "on_missing": "null"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "li_jane123",
+  "full_name": "Jane Doe",
+  "headline": "Senior Software Engineer at Stripe",
+  "location": { "city": "San Francisco", "region": "CA", "country": "US" },
+  "email": "jane.doe@example.com",
+  "phone": "+14155550101",
+  "linkedin_url": "https://linkedin.com/in/janedoe",
+  "github_url": "https://github.com/janedoe",
+  "portfolio_url": null,
+  "summary": "Building reliable distributed systems.",
+  "skills": ["Python", "Go", "Distributed Systems", "Kafka", "PostgreSQL"],
+  "experience": [
+    {
+      "company": "Stripe",
+      "title": "Senior Software Engineer",
+      "start": "2021-03",
+      "end": null,
+      "description": "Led payment infrastructure redesign."
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ]
+}

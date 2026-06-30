@@ -1,0 +1,30 @@
+{
+  "id": "li_alice789",
+  "full_name": "Alice Wong",
+  "headline": "Data Scientist at OpenAI",
+  "location": { "city": "Seattle", "region": "WA", "country": "US" },
+  "email": "alice.wong@example.com",
+  "phone": "+12065550103",
+  "linkedin_url": "https://linkedin.com/in/alicewong",
+  "github_url": "https://github.com/alicewongml",
+  "portfolio_url": null,
+  "summary": "Focusing on large language models and reinforcement learning.",
+  "skills": ["Python", "PyTorch", "Machine Learning", "NLP", "Data Engineering"],
+  "experience": [
+    {
+      "company": "OpenAI",
+      "title": "Data Scientist",
+      "start": "2022-01",
+      "end": null,
+      "description": "Researching model alignment."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "degree": "Ph.D.",
+      "field": "Artificial Intelligence",
+      "end_year": 2021
+    }
+  ]
+}

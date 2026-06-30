@@ -1,0 +1,47 @@
+{
+  "id": "li_enterprise_mock_999",
+  "full_name": "Mock Candidate",
+  "headline": "Experienced Professional at MockCorp",
+  "location": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US"
+  },
+  "email": "mock.candidate@example.com",
+  "phone": "+12125550199",
+  "linkedin_url": "https://linkedin.com/in/mockcandidate",
+  "github_url": "https://github.com/mockcandidate",
+  "portfolio_url": "https://mockcandidate.dev",
+  "summary": "This is a mocked LinkedIn Enterprise API response. I specialize in building scalable systems and leading technical teams.",
+  "skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "System Architecture",
+    "Team Leadership"
+  ],
+  "experience": [
+    {
+      "company": "MockCorp",
+      "title": "Lead Engineer",
+      "start": "2020-01",
+      "end": null,
+      "description": "Leading the core platform team."
+    },
+    {
+      "company": "Startup Inc",
+      "title": "Software Engineer",
+      "start": "2016-05",
+      "end": "2019-12",
+      "description": "Developed backend microservices."
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "M.S.",
+      "field": "Computer Science",
+      "end_year": 2016
+    }
+  ]
+}

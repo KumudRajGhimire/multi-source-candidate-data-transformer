@@ -1,0 +1,30 @@
+{
+  "id": "li_robert321",
+  "full_name": "Robert Davis",
+  "headline": "Data Engineer at Netflix",
+  "location": { "city": "Los Angeles", "region": "CA", "country": "US" },
+  "email": "robert.davis@example.com",
+  "phone": "+13105550104",
+  "linkedin_url": "https://linkedin.com/in/robertdavis",
+  "github_url": "https://github.com/robertdavis_data",
+  "portfolio_url": null,
+  "summary": "Building scalable data pipelines and warehouses.",
+  "skills": ["Python", "SQL", "Spark", "AWS", "Snowflake"],
+  "experience": [
+    {
+      "company": "Netflix",
+      "title": "Data Engineer",
+      "start": "2018-09",
+      "end": null,
+      "description": "Optimizing streaming metrics pipeline."
+    }
+  ],
+  "education": [
+    {
+      "institution": "UCLA",
+      "degree": "B.S.",
+      "field": "Computer Science",
+      "end_year": 2018
+    }
+  ]
+}
